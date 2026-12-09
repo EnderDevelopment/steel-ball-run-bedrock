@@ -1,0 +1,13 @@
+{
+  "resource_pack_name": "SteelBallRun_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "steel_ball": { "textures": "textures/items/steel_ball" },
+    "corpse_heart": { "textures": "textures/items/corpse_heart" },
+    "corpse_eye": { "textures": "textures/items/corpse_eye" },
+    "corpse_spine": { "textures": "textures/items/corpse_spine" },
+    "corpse_arm": { "textures": "textures/items/corpse_arm" },
+    "corpse_leg": { "textures": "textures/items/corpse_leg" },
+    "stand_marker": { "textures": "textures/items/stand_marker" }
+  }
+}

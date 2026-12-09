@@ -1,0 +1,14 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sbr:corpse_leg",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": { "texture": "corpse_leg" },
+      "minecraft:display_name": { "value": "Saint Corpse Part: Leg" },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}
